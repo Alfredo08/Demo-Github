@@ -1,0 +1,31 @@
+id,producto,categoria,cantidad,precio_unitario,fecha_venta,ciudad,metodo_pago
+1,Laptop,Computación,2,15000,2026-01-05,Monterrey,Tarjeta
+2,Monitor,Computación,1,3500,2026-01-06,Monterrey,Transferencia
+3,Teclado,Accesorios,3,850,2026-01-07,Saltillo,Tarjeta
+4,Mouse,Accesorios,2,450,2026-01-08,Monterrey,Transferencia
+5,Audífonos,Audio,5,1200,2026-01-09,Monterrey,Transferencia
+6,Bocina,Audio,4,1800,2026-01-10,Monterrey,Tarjeta
+7,Smartphone,Telefonía,1,9500,2026-01-11,Saltillo,Tarjeta
+8,Tablet,Computación,5,6500,2026-01-12,Puebla,Tarjeta
+9,Cargador,Accesorios,5,350,2026-01-13,Saltillo,Transferencia
+10,Smartwatch,Wearables,5,2800,2026-01-14,Ciudad de México,Tarjeta
+11,Laptop,Computación,4,15000,2026-01-15,Puebla,Efectivo
+12,Monitor,Computación,1,3500,2026-01-16,Saltillo,Transferencia
+13,Teclado,Accesorios,4,850,2026-01-17,Guadalajara,Efectivo
+14,Mouse,Accesorios,2,450,2026-01-18,Saltillo,Efectivo
+15,Audífonos,Audio,1,1200,2026-01-19,Monterrey,Efectivo
+16,Bocina,Audio,1,1800,2026-01-20,Guadalajara,Efectivo
+17,Smartphone,Telefonía,5,9500,2026-01-21,Guadalajara,Tarjeta
+18,Tablet,Computación,4,6500,2026-01-22,Puebla,Tarjeta
+19,Cargador,Accesorios,4,350,2026-01-23,Monterrey,Transferencia
+20,Smartwatch,Wearables,3,2800,2026-01-24,Puebla,Efectivo
+21,Laptop,Computación,5,15000,2026-01-25,Saltillo,Transferencia
+22,Monitor,Computación,1,3500,2026-01-26,Monterrey,Transferencia
+23,Teclado,Accesorios,2,850,2026-01-27,Guadalajara,Tarjeta
+24,Mouse,Accesorios,2,450,2026-01-28,Monterrey,Efectivo
+25,Audífonos,Audio,3,1200,2026-01-29,Ciudad de México,Transferencia
+26,Bocina,Audio,3,1800,2026-01-30,Saltillo,Efectivo
+27,Smartphone,Telefonía,3,9500,2026-01-31,Saltillo,Transferencia
+28,Tablet,Computación,3,6500,2026-01-31,Monterrey,Transferencia
+29,Cargador,Accesorios,2,350,2026-01-31,Puebla,Transferencia
+30,Smartwatch,Wearables,2,2800,2026-01-31,Saltillo,Efectivo
